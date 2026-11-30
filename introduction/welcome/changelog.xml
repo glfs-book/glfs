@@ -46,6 +46,15 @@
     -->
 
     <listitem>
+      <para>November 30th, 2026</para>
+      <itemizedlist>
+        <listitem>
+          <para>[zeckma] - libgbm: 1.1.2 -&gt; 1.1.3.</para>
+        </listitem>
+      </itemizedlist>
+    </listitem>
+
+    <listitem>
       <para>November 21st, 2026</para>
       <itemizedlist>
         <listitem>
