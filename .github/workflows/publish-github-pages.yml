@@ -30,7 +30,7 @@ jobs:
       - name: Install dependencies
         run: |
           sudo apt update
-          sudo apt -y install libxml2 libxml2-utils libxslt1.1 xsltproc docbook-xsl docbook-xsl-ns docbook-xsl-doc-html tidy make
+          sudo apt -y install libxml2-utils libxslt1.1 xsltproc docbook-xsl docbook-xsl-ns docbook-xsl-doc-html tidy make
       - name: Checkout
         uses: actions/checkout@v6
       - name: Setup Pages
