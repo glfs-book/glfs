@@ -54,7 +54,7 @@
 <screen><userinput>mkdir build &amp;&amp;
 cd    build &amp;&amp;
 
-meson setup --prefix=$XORG_PREFIX                       \
+meson setup --prefix=/usr                               \
             --buildtype=release                         \
             --default-library=shared                    \
             $(pkgconf opengl || echo -D gl_provider=gl) \
