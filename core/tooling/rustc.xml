@@ -173,7 +173,7 @@ ln -svfn rustc-&rustc-version; /opt/rustc</userinput></screen>
     </para>
 
 <screen><userinput>cat &gt; bootstrap.toml &lt;&lt; "EOF" &amp;&amp;
-<literal># See bootstrap.toml.example for more possible options,
+<literal># See bootstrap.example.toml for more possible options,
 # and see src/bootstrap/defaults/bootstrap.dist.toml for a few options
 # automatically set when building from a release tarball.
 # A decent number of options need to be changed.
